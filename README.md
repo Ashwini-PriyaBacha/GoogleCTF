@@ -312,6 +312,11 @@ Store inside:
 ```text
 Screenshots/
 ```
+<img width="1917" height="1187" alt="Screenshot 2026-05-26 131751" src="https://github.com/user-attachments/assets/c8372900-cfc8-4b50-a0bc-e9e2e78222ac" />
+<img width="1912" height="1173" alt="Screenshot 2026-05-26 131656" src="https://github.com/user-attachments/assets/43996439-e101-4add-84de-78998d1afd7c" />
+<img width="1918" height="1129" alt="Screenshot 2026-05-26 132329" src="https://github.com/user-attachments/assets/c8ff6285-877f-4aec-be46-1376c3d1646b" />
+<img width="1311" height="853" alt="Screenshot 2026-05-26 135424" src="https://github.com/user-attachments/assets/b4b6d386-d451-4cf4-9fb2-bf4a0c53c31e" />
+<img width="1459" height="1199" alt="Screenshot 2026-05-26 135517" src="https://github.com/user-attachments/assets/31747fa9-6a99-4629-9346-fa01485cd4c1" />
 
 ---
 
